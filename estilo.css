@@ -1,0 +1,15 @@
+h1{
+    color: blue;
+}
+#subtitulo{
+    color: chocolate;
+}
+.texto{color: darkorange;
+
+}
+#principal p{
+    font-weight: 900;
+}
+a{
+    display: block;
+}
